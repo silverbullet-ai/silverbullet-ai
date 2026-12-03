@@ -7,10 +7,6 @@
 I believe **discipline beats motivation** —
 and **clarity beats chaos**.
 ---
-## Activity 📊
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=silverbullet-ai\&theme=dark\&hide_border=true)](https://github.com/silverbullet-ai)
----
 ## 🧠 What I Work On
 
 * 🐍 **Python** — automation, tooling, structured design
