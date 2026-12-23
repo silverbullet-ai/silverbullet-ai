@@ -1,84 +1,37 @@
-# 👋 Hey, I'm Aahish — **Silver Bullet**
+# Aahish Aayan
 
-### Data Science Enthusiast · Applied AI · Python · Java · Systems Thinking
+### AI Engineer | Data Science | Applied Machine Learning | Software Development
 
-> From solving problems → writing scripts → engineering systems that hold up.
-
-I believe **discipline beats motivation** —
-and **clarity beats chaos**.
----
-## 🧠 What I Work On
-
-* 🐍 **Python** — automation, tooling, structured design
-* ☕ **Java** — OOP, clean architecture, backend thinking
-* 🤖 **Applied AI & Machine Learning** — building and understanding intelligent systems
-* 📊 **Data Science** — statistics, analysis, modeling, and experimentation
-
-I observe before I optimize.
-
-I look for **patterns beneath the noise**, understand the problem first, and then build the solution.
-
-I don't just train models.
-I study the **systems, decisions, and structures** that make intelligence useful.
+Building intelligent systems through mathematical foundations, computational thinking, and disciplined engineering.
 
 ---
 
-## ⚙️ Engineering Philosophy
+## Technical Expertise
 
-**Precision over noise.**
-**Structure over shortcuts.**
-**Understanding over imitation.**
+- **Programming:** Python, Java, SQL
+- **Artificial Intelligence:** Machine Learning, Deep Learning, NLP, Generative AI
+- **Data Science:** Statistical Analysis, Data Processing, Exploratory Data Analysis, Data Visualization
+- **Development:** Backend Development, API Integration, Application Development
+- **Tools & Technologies:** Git, GitHub, Linux, Jupyter Notebook, Streamlit, Flask
 
-I believe good engineering is not about using the most complicated solution.
+## Engineering Principles
 
-It's about understanding the problem deeply enough to know **what actually needs to be built.**
+- Precision in problem-solving.
+- Clarity in system design.
+- Strong foundations before implementation.
+- Analytical thinking backed by evidence.
+- Maintainable, scalable, and reliable solutions.
 
-> Understand deeply.
-> Act deliberately.
-> Build to last.
+## Current Focus
 
----
+Advancing expertise in artificial intelligence, data science, machine learning, and software engineering, with an emphasis on developing practical and intelligent solutions.
 
-## 🌌 Personal Philosophy
+## Projects & Research
 
-Learning, to me, is more than a function of the human mind.
-
-It feels like an **attribute of the soul**.
-
-When the mind is curious,
-the discipline is consistent,
-and the soul is aligned —
-
-**growth becomes natural.**
+Exploring and developing solutions across data-driven applications, intelligent systems, automation, and applied machine learning.
 
 ---
 
-## 🪶 Beyond Code
+**Aahish Aayan**
 
-Sometimes I write poems.
-
-Sometimes I write stories.
-
-Sometimes I simply observe.
-
-Because there are spaces where **logic falls silent**,
-and not everything meaningful needs to be compiled.
-
----
-
-## 🛠️ Current Direction
-
-I'm building toward a deeper understanding of:
-
-**AI → Data → Systems → Intelligence**
-
-Not chasing every new technology.
-
-Learning the foundations.
-Building practical things.
-Understanding why they work.
-
----
-
-> **Silver Bullet**
-> *Precise. Intentional. Built with purpose.*
+[GitHub](https://github.com/silverbullet-ai)
